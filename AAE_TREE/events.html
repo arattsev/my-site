@@ -1,0 +1,2524 @@
+<!DOCTYPE html>
+<html xml:lang="ru" lang="ru" dir="ltr" xmlns="http://www.w3.org/1999/xhtml">
+<head dir="ltr" lang="ru">
+	<title>Моё семейное древо - События</title>
+	<meta charset="UTF-8" />
+	<meta name ="viewport" content="width=device-width, height=device-height, initial-scale=1.0, minimum-scale=0.5, maximum-scale=10.0, user-scalable=yes" />
+	<meta name ="apple-mobile-web-app-capable" content="yes" />
+	<meta name="generator" content="Gramps AIO64-5.2.2-r1-f905d14 http://gramps-project.org/" />
+	<meta name="author" content="" />
+	<meta name="robots" content="noindex" />
+	<meta name="googlebot" content="noindex" />
+	<link href="images/favicon2.ico" rel="shortcut icon" type="image/x-icon" />
+	<link href="css/ancestortree.css" media="screen" rel="stylesheet" type="text/css" />
+	<link href="css/narrative-print.css" media="print" rel="stylesheet" type="text/css" />
+	<link href="css/narrative-screen.css" media="screen" rel="stylesheet" type="text/css" />
+	<link href="css/Basic-Ash.css" media="screen" rel="alternate stylesheet" title="Пепел" type="text/css" />
+	<link href="css/Basic-Blue.css" media="screen" rel="alternate stylesheet" title="Голубой" type="text/css" />
+	<link href="css/Basic-Cypress.css" media="screen" rel="alternate stylesheet" title="Кипарис" type="text/css" />
+	<link href="css/Basic-Lilac.css" media="screen" rel="alternate stylesheet" title="Сиреневый" type="text/css" />
+	<link href="css/Basic-Peach.css" media="screen" rel="alternate stylesheet" title="Персиковый" type="text/css" />
+	<link href="css/Basic-Spruce.css" media="screen" rel="alternate stylesheet" title="Ель" type="text/css" />
+	<link href="css/Mainz.css" media="screen" rel="alternate stylesheet" title="Майнц" type="text/css" />
+	<link href="css/Nebraska.css" media="screen" rel="alternate stylesheet" title="Небраска" type="text/css" />
+	<script>function navFunction() { var x = document.getElementById("dropmenu"); if (x.className === "nav") { x.className += " responsive"; } else { x.className = "nav"; } }</script>
+</head>
+<body dir="ltr">
+	<div id="outerwrapper">
+		<div class="ltr" id="header">
+			<button href="javascript:void(0);" class="navIcon" onclick="navFunction()">&#8801;</button>
+			<h1 class="nav" id="SiteTitle">Моё семейное древо</h1>
+		</div>
+		<div class="wrappernav ltr" id="nav" role="navigation">
+			<div class="container">
+				<ul class="nav dropmenu" id="dropmenu">
+					<li><a href="C:\Users\iSasha\AAE_NAVWEB\svgview.html" title="Дерево">Дерево</a></li>
+					<li><a href="individuals.html" title="Люди">Люди</a></li>
+					<li><a href="index.html" title="Фамилии">Фамилии</a></li>
+					<li><a href="families.html" title="Семьи">Семьи</a></li>
+					<li class = "CurrentSection"><a href="events.html" title="События">События</a></li>
+					<li><a href="addressbook.html" title="Адресная книга">Адресная книга</a></li>
+					<li><a href="updates.html" title="Обновления">Обновления</a></li>
+					<li><a href="statistics.html" title="Статистика">Статистика</a></li>
+					<li><a href="cal/2024/index.html" title="Веб-календарь">Веб-календарь</a></li>
+					<li><a onclick="history.go(-1);">Предыдущее</a></li>
+					<li><a onclick="history.go(+1);">Следующее</a></li>
+				</ul>
+			</div>
+		</div>
+		<button id="gototop" onclick="GoToTop()" title="Перейти наверх">
+			<svg class="triangle" viewBox="0 0 100 100">
+				<polygon points="0,100 100,100, 50,10">
+				</polygon>
+			</svg>
+		</button>
+	
+<script>
+//Get the button
+var gototop = document.getElementById("gototop");
+
+// When the user scrolls down 200px from the top of the document,
+// show the button
+window.onscroll = function() {scroll()};
+
+function scroll() {
+  if (document.body.scrollTop > 200 ||
+      document.documentElement.scrollTop > 200) {
+    gototop.style.display = "block";
+  } else {
+    gototop.style.display = "none";
+  }
+}
+
+// When the user clicks on the button, scroll to the top of the document
+function GoToTop() {
+  document.body.scrollTop = 0;
+  document.documentElement.scrollTop = 0;
+}
+</script>
+
+		<div class="content" id="EventList">
+			<p id="description">
+			Эта страница содержит список всех событий из базы данных, отсортированный по их типу и дате (если таковая указана). Выбор Gramps ID ведёт к странице соответствующего события.
+			</p>
+			<div id="ltr">
+				<ul class="ltr">
+					<li><a href="#…" title="Alphabet Menu: …">…</a></li>
+					<li><a href="#А" title="Alphabet Menu: А">А</a></li>
+					<li><a href="#Б" title="Alphabet Menu: Б">Б</a></li>
+					<li><a href="#В" title="Alphabet Menu: В">В</a></li>
+					<li><a href="#О" title="Alphabet Menu: О">О</a></li>
+					<li><a href="#П" title="Alphabet Menu: П">П</a></li>
+					<li><a href="#Р" title="Alphabet Menu: Р">Р</a></li>
+					<li><a href="#С" title="Alphabet Menu: С">С</a></li>
+				</ul>
+			</div>
+			<table class="infolist primobjlist alphaevent ltr">
+				<thead>
+					<tr>
+						<th class="ColumnRowLabel">Буква</th>
+						<th class="ColumnType">Тип</th>
+						<th class="ColumnDate">Дата</th>
+						<th class="ColumnGRAMPSID">Gramps ID</th>
+						<th class="ColumnPerson">Лицо</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr class = "BeginLetter BeginType">
+						<td class="ColumnLetter"><a id="…" name="…" title="Типы событий на букву …">…</a></td>
+						<td class="ColumnType" title="_UPD">_UPD</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/d/f641eec6be411e3aee8e38bb6d7.html" title="E0047">E0047</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/9/f641eec6be4441ab586115109b.html">Аратцева, Ирина Евгеньевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/f/9/f641eec6cde61ec5e41b71fc79f.html" title="E0049">E0049</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/a/f641eec6cd42e2b9a13ab9aa7a7.html">Аратцев, Анатолий Александрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/3/0/f641eec6dce5a9bf7296dbc8603.html" title="E0051">E0051</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/1/f641eec6dc45b0b294f9eb0f61b.html">Аратцев, Александр Ефимович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/b/5/f641eec6f2237490cc8d282025b.html" title="E0057">E0057</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/9/f641eec6f223c7a7e8d8ba1e097.html">Аратцев, Николай Александрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/e/0/f641eec70266e643a5c8785d80e.html" title="E0059">E0059</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/5/a/f641eec701c40ae4dcc45b3e5a5.html">Аратцев, Антон Николаевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/8/8/f641eec7198333941b620edea88.html" title="E0062">E0062</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/5/0/f641eec713e1c503c038cb8cd05.html">Литвинов, Матвей</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/0/f641eec72855a97a90f4996e706.html" title="E0064">E0064</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/f/9/f641eec72854fb6b7460a43879f.html">Литвинов, Олег</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/6/f641eec73432b3083eb5b512b67.html" title="E0065">E0065</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/4/f641eec7339394810909e18e846.html">Литвинова, Влада</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/9/f641eec77de77d38a3beb3b2b96.html" title="E0076">E0076</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/d/f641eec77de3f0ebee5f8d520d6.html">Хоров, Иван</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/4/d/f641eec789272cdeb5e05fdb7d4.html" title="E0079">E0079</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/2/1/f641eec78925f556c411beaa12.html">Аратцев, Геннадий Александрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/b/f641eec79c85d957af6cf660cb7.html" title="E0082">E0082</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/5/3/f641eec79c869f5ea9704bf8e35.html">Гончарова, Вторая жена</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/e/f641eec7b62160b342a53176bec.html" title="E0087">E0087</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/4/8/f641eec7b6222a7c94c91ddbf84.html">Титова, Людмила</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/1/6/f641eec7c6659de8b9c658af761.html" title="E0090">E0090</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/0/f641eec7c6638659d61d80ac706.html">Половинко, Нина</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/8/d/f641eec7cac1c61a12be7f6efd8.html" title="E0091">E0091</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/e/f641eec7ca217c11a96fdb0f0e3.html">Иовлев, Николай</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/f/f641eec821f2d18ce7095beebf7.html" title="E0108">E0108</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/e/a/f641eec821f5aa8088c3e7be1ae.html">Аратцева, Зинаида Александровна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/3/f/f641eec82835c1fe44e7393b0f3.html" title="E0110">E0110</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/d/8/f641eec828377f3b6553df54b8d.html">Половинко, Иван</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/a/3/f641eec83136c7c581389fb583a.html" title="E0112">E0112</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/3/f641eec8313526634a2608a0036.html">Половинко, Юра</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/5/f641eec83e110913b9d109ecd5d.html" title="E0113">E0113</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/e/f641eec8395212252eb023e4de6.html">Половинко, Сергей</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/0/5/f641eec844f7e052d1665bb9b50.html" title="E0115">E0115</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/0/f641eec844513afd205aa37b303.html">Половинко, Галина</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/a/f641eec84e7783b228813110fac.html" title="E0116">E0116</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/9/1/f641eec84e713142e55cd1ab919.html">Аратцева, Людмила Генадьевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/7/f641eec85557ea908374d7d417c.html" title="E0118">E0118</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/e/f641eec8555500e5449695fefe7.html">Куленок, Татьяна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/b/0/f641eec86445b4580b83b7baf0b.html" title="E0121">E0121</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/0/9/f641eec864440e44f568402f190.html">Аратцев, Владимир Генадьевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/a/0/f641eec871c75b50a8fc209f30a.html" title="E0122">E0122</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/a/5/f641eec871c41a81d1dfd6c555a.html">Чумаченко, Павел</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/9/8/f641eec88b63834c21158088989.html" title="E0128">E0128</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/b/f641eec88b6d3135f24f4f7cbb.html">Чумаченко, Николай</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/e/9/f641eec89c34b8483f550b8369e.html" title="E0131">E0131</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/4/d/f641eec89b9e0ae0cb46ee9ed4.html">Алюнина, Наталья</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/5/d/f641eec8b6e25541e50ce9102d5.html" title="E0138">E0138</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/d/1/f641eec8b6e59f17c4279f5931d.html">Иовлева, Александра</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/5/f641eec8bd2266984c985089d5d.html" title="E0141">E0141</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/8/3/f641eec8bd211447bd16818fa38.html">Иовлева</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/0/2/f641eec8c8650d8ad40e79d320.html" title="E0144">E0144</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/c/8/f641eec8c8629597c259237d98c.html">Иовлев, Павел</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/0/f/f641eec8ce0736e16d741d7c5f0.html" title="E0146">E0146</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/2/8/f641eec8ce06d5b7aa4484c0482.html">Дубинин, Руслан</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/a/f641eec8d9466fdc994dd06c0a6.html" title="E0147">E0147</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/f/f/f641eec8d8a440562711b34e7ff.html">Дубинин, Николай</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/1/0/f641eec8dd0a4b50be9588d801.html" title="E0148">E0148</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/2/f641eec8dd045ac9d7d51ce5a2b.html">Аратцева, Оксана Владимировна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/e/6/f641eec8eca50e155d4b758aa6e.html" title="E0149">E0149</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/2/8/f641eec8eca66bc672b2eafc782.html">Дубинина, Людмила</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/b/8/f641eec8f10596ac32acbc59b8b.html" title="E0150">E0150</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/5/f641eec8f10dd71014d8e58f57.html">Половинко, Алиса</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/b/f641eec90a548818d241cac0eb6.html" title="E0152">E0152</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/2/8/f641eec909b2f22c80efd894482.html">Лепешкина, Ирина</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/a/2/f641eec90d77a4fec730c89e12a.html" title="E0153">E0153</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/f/a/f641eec90d7747baf32d5dcccaf.html">Половинко, София</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/4/9/f641eec91772438ada533b39594.html" title="E0154">E0154</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/c/f641eec91273b299ddc046b4c6.html">Чумаченко, Дмитрий</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/4/b/f641eec91d11121a809baf5a1b4.html" title="E0156">E0156</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/d/5/f641eec91d11549d0b36809ec5d.html">Димитрюк, Александра</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/1/6/f641eec92354e780f2fd9469b61.html" title="E0158">E0158</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/9/9/f641eec923562330606fceef599.html">Чумаченко, Зоя</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/b/1/f641eec93615ae89649e545eb1b.html" title="E0159">E0159</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/a/f/f641eec935774865d2d6537aafa.html">Чумаченко, Екатерина</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/1/f641eec93cf7d046a54f3475e1d.html" title="E0160">E0160</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/2/9/f641eec93cf1cffcddce6951492.html">Чумаченко, Андрей</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/5/e/f641eec950d2ae410a853b12be5.html" title="E0161">E0161</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/a/8/f641eec950d4e78ca2200a74a8a.html">Чумаченко, Анна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/5/f641eec9567385e8e5544becd5c.html" title="E0162">E0162</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/e/e/f641eec955d23bb80ee164179ee.html">Васильев, Алексей</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/2/f641eec969c44628c2915b9f627.html" title="E0164">E0164</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/8/f641eec969c2efc5a5f7962598b.html">Васильева, Софья</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/0/7/f641eec9751a2c72d493272e70.html" title="E0165">E0165</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/4/1/f641eec9751557b3a45c09e4b14.html">Казаков, Дмитрий</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/3/f641eec97bf55fee333cf136c3c.html" title="E0166">E0166</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/0/e/f641eec97b5376a6bda08e082e0.html">Казаков, Владимир</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/3/f641eec980516cd795b15e2473c.html" title="E0167">E0167</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/0/1/f641eec97fb303d696f268e9210.html">Половинко, Вениамин Эсквайр</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/1/5/f641eec9a53707f014b101d7751.html" title="E0170">E0170</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/4/3/f641eec9a53348060a468ed334.html">Аратцев, Екатерина</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/a/7/f641eeca89b5f7ee663eeaf337a.html" title="E0198">E0198</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/5/9/f641eeca89b24adf57021739b95.html">Орловский, Пётр</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/c/f641eeca93610237142e8375c7.html" title="E0200">E0200</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/d/f641eeca9361d91909d02f279db.html">Матвеев, Андрей</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/b/f641eeca9ae2404661921f3a8bc.html" title="E0202">E0202</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/8/8/f641eeca9ae6ac03db22b5cd188.html">Матвеев, Василий</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/2/e/f641eecac42738b27013fab03e2.html" title="E0212">E0212</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/1/2/f641eecac386d8b76fe0ce10e21.html">Матвеева, Елена</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/9/0/f641eecac9c134bb5c6a294f809.html" title="E0214">E0214</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/2/b/f641eecac9c466be6f3aee575b2.html">Матвеев, Сергей</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/4/1/f641eecad645e11ab904b19e714.html" title="E0216">E0216</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/0/8/f641eecad467b069a6da251f780.html">Матвеева, Мария</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/e/f641eecadd21523e58fad7c47e7.html" title="E0218">E0218</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/d/f641eecadc81232a2aa8b2b42db.html">Матвеев, Анна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/a/2/f641eecae907b11a3379fc71d2a.html" title="E0220">E0220</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/1/d/f641eecae9025db5f57b41b53d1.html">Матвеева, Александра</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/9/f641eecaf12973a33941e5fe9d.html" title="E0222">E0222</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/2/6/f641eecaf12d88269aefd21862.html">Матвеев, Алексей</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/e/b/f641eecb0a2758f4b8786047bbe.html" title="E0224">E0224</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/2/f641eecb09871279514f3b5d127.html">Матвеев, Елизавета</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/5/e/f641f64fd5ca51ea366f3ee5.html" title="E0343">E0343</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/1/f641f64fd5c159ab3151686b416.html">Аратцева, Татьяна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/0/a/f641f64fe2762101af23e2b38a0.html" title="E0345">E0345</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/5/2/f641f64fe271d8adeb87f95e525.html">Аратцева, Женя</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/8/9/f641f6515fd71e147fb11c8d198.html" title="E0420">E0420</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/1/d/f641f6515f33e58de847c7879d1.html">Васильев, Илья</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/8/6/f641f65220252bdc61e79835868.html" title="E0448">E0448</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/5/9/f641f65220235df126460625995.html">, Харитон</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/3/8/f641f65272f5503610fd883b383.html" title="E0463">E0463</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/f/8/f641f65272f4de84e61ff93ac8f.html">Йошт, Галина</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/0/f641f6527cf20d08eed8b1d1007.html" title="E0465">E0465</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/a/0/f641f6527cf2a84717bceb8d30a.html">Йошт, Виток</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/3/f641f6528331f292bcbbce5dd3d.html" title="E0467">E0467</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/1/8/f641f6528292ebee84e96cc9481.html">Йошт, Бронек</a></span>
+						</td>
+					</tr>
+					<tr class = "BeginLetter BeginType">
+						<td class="ColumnLetter"><a id="А" name="А" title="Типы событий на букву А">А</a></td>
+						<td class="ColumnType" title="Амнистия">Амнистия</td>
+						<td class="ColumnDate">1955</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/3/f6f3e13bc784ddd10cfa3f66f37.html" title="E0868">E0868</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/4/b/f6b6fb42bb73f965e9aaaaf80b4.html">Зацаревная, Мария Федоровна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1955</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/8/1/f6f3e2274c1150a3e0a94ac3318.html" title="E0869">E0869</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/e/8/f641f65243843fab1f267eb5d8e.html">Животок, Михаил Федосеевич</a></span>
+						</td>
+					</tr>
+					<tr class = "BeginLetter BeginType">
+						<td class="ColumnLetter"><a id="Б" name="Б" title="Типы событий на букву Б">Б</a></td>
+						<td class="ColumnType" title="Брак">Брак</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/0/f641eecba0d147acafe5bc4530d.html" title="E0245">E0245</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="father"><a href="ppl/6/d/f641eec77de3f0ebee5f8d520d6.html">Хоров, Иван</a></span>
+							<span class="mother"><a href="ppl/3/9/f641eec772027693ee1b4036993.html">Хорова, Тамара Александровна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/a/6/f641eecbb57f343985b3f1da6a.html" title="E0250">E0250</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="father"><a href="ppl/3/e/f641eec7ca217c11a96fdb0f0e3.html">Иовлев, Николай</a></span>
+							<span class="mother"><a href="ppl/d/1/f641eec8b6e59f17c4279f5931d.html">Иовлева, Александра</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/1/e/f641eecbc972f587fd83a8d29e1.html" title="E0254">E0254</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="father"><a href="ppl/d/8/f641eec828377f3b6553df54b8d.html">Половинко, Иван</a></span>
+							<span class="mother"><a href="ppl/6/0/f641eec7c6638659d61d80ac706.html">Половинко, Нина</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/9/4/f641eecbf172831df5222b5b249.html" title="E0261">E0261</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="father"><a href="ppl/c/8/f641eec8c8629597c259237d98c.html">Иовлев, Павел</a></span>
+							<span class="mother"><a href="ppl/8/3/f641eec8bd211447bd16818fa38.html">Иовлева</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/5/9/f641eecc26878890e8d95094395.html" title="E0270">E0270</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="father"><a href="ppl/0/8/f641eec897375a3ba342b50080.html">Аратцев, Данила Владимирович</a></span>
+							<span class="mother"><a href="ppl/4/9/f641eec99631de4b0602e28c494.html">Аратцева, Анна</a></span>
+						</td>
+					</tr>
+					<tr class = "BeginLetter BeginType">
+						<td class="ColumnLetter"><a id="В" name="В" title="Типы событий на букву В">В</a></td>
+						<td class="ColumnType" title="Воинская служба">Воинская служба</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/8/b/f6f3d93834d71bdb08a41366db8.html" title="E0865">E0865</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/e/8/f641f65243843fab1f267eb5d8e.html">Животок, Михаил Федосеевич</a></span>
+						</td>
+					</tr>
+					<tr class = "BeginLetter BeginType">
+						<td class="ColumnLetter"><a id="О" name="О" title="Типы событий на букву О">О</a></td>
+						<td class="ColumnType" title="Образование">Образование</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/5/7/f641eec87c424c890f52a86c275.html" title="E0126">E0126</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/a/5/f641eec871c41a81d1dfd6c555a.html">Чумаченко, Павел</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/9/f6f3d61d1303854be62044e9a96.html" title="E0863">E0863</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/e/8/f641f65243843fab1f267eb5d8e.html">Животок, Михаил Федосеевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">с 1993 по 1996</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/f/e/f641eec87d84bf0b051b82f47ef.html" title="E0127">E0127</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/a/5/f641eec871c41a81d1dfd6c555a.html">Чумаченко, Павел</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">с 1996 по 2001</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/0/f641eec87b058a6a2d1876a3807.html" title="E0125">E0125</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/a/5/f641eec871c41a81d1dfd6c555a.html">Чумаченко, Павел</a></span>
+						</td>
+					</tr>
+					<tr class = "BeginLetter BeginType">
+						<td class="ColumnLetter"><a id="П" name="П" title="Типы событий на букву П">П</a></td>
+						<td class="ColumnType" title="Причина смерти">Причина смерти</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/f/b/f6f3d87c61541fd3b21cee15ebf.html" title="E0864">E0864</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/e/8/f641f65243843fab1f267eb5d8e.html">Животок, Михаил Федосеевич</a></span>
+						</td>
+					</tr>
+					<tr class = "BeginType">
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="Проживание">Проживание</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/4/6/f641eec703a4c719a98fa66e464.html" title="E0060">E0060</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/5/a/f641eec701c40ae4dcc45b3e5a5.html">Аратцев, Антон Николаевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/9/3/f641eec83ff59b36f9669181c39.html" title="E0114">E0114</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/e/f641eec8395212252eb023e4de6.html">Половинко, Сергей</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/3/2/f641eec877e618ef8a2a6589b23.html" title="E0123">E0123</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/a/5/f641eec871c41a81d1dfd6c555a.html">Чумаченко, Павел</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/3/9/f641eec8f2e7c418c47a2e43693.html" title="E0151">E0151</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/5/f641eec8f10dd71014d8e58f57.html">Половинко, Алиса</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/1/f/f644a865cf31c9cf5c3bc5e17f1.html" title="E0808">E0808</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/1/9/f644a77759375f05d9d40a2a391.html">Гордиенко, Виктор Алексеевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/1/4/f644a9d08092e9742597beeb841.html" title="E0810">E0810</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/1/5/f644a888edc1b401fba010fe851.html">Сидоркина, Альбина Алексеевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/8/5/f644aafbd7051e1ceb6148be58.html" title="E0812">E0812</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/5/7/f644aa0784b4fdb0939e1d54f75.html">Захарова, Тамара Алексеевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/1/f6f3e2bb3b56a46a83675db4517.html" title="E0870">E0870</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/4/b/f6b6fb42bb73f965e9aaaaf80b4.html">Зацаревная, Мария Федоровна</a></span>
+						</td>
+					</tr>
+					<tr class = "BeginLetter BeginType">
+						<td class="ColumnLetter"><a id="Р" name="Р" title="Типы событий на букву Р">Р</a></td>
+						<td class="ColumnType" title="Рождение">Рождение</td>
+						<td class="ColumnDate">1845</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/4/f641eec8c363114f45c0b009346.html" title="E0142">E0142</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/8/3/f641eec8bd211447bd16818fa38.html">Иовлева</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1860</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/b/4/f64516a621258e152d8ba1f74b.html" title="E0820">E0820</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/4/3/f63c8a142bf1a3ff0228b233a34.html">Аратцев, Ефим</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1862</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/b/4/f64522c44ac7d74793dd6dc654b.html" title="E0823">E0823</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/7/f63c8b06ef1709495aca7ddd773.html">Аратцева, Селектина</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1875</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/5/a/f641eec7d246358a91267dba3a5.html" title="E0093">E0093</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/e/f641eec7ca217c11a96fdb0f0e3.html">Иовлев, Николай</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1875</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/e/9/f641eec8b8c37b005afb2ca809e.html" title="E0139">E0139</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/d/1/f641eec8b6e59f17c4279f5931d.html">Иовлева, Александра</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1884</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/8/4/f6ea4f7fc1927dda3fe0cc94548.html" title="E0847">E0847</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/b/f641f651f846c5b6bef89734eb6.html">Животок, Федосий Васильевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1888</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/a/3/f6ea51bb6ee15e956d097acff3a.html" title="E0849">E0849</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/1/f641f651f2a48be1de2f6e5b716.html">Охрименко, Устина Харитоновна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1896</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/f/f641eec6e006cbbd14d838860f7.html" title="E0053">E0053</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/1/f641eec6dc45b0b294f9eb0f61b.html">Аратцев, Александр Ефимович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1906</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/8/f63c487f23e73782799834d9087.html" title="E0023">E0023</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/d/f63c4802c35b23b2091a4a17d7.html">Матвеев, Александр</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1906</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/2/4/f644bc0db041a465abd44fb6342.html" title="E0817">E0817</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/e/f6448619b384dd0eaa5ad5831eb.html">Аратцев, Семен Ефимович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1906-02-23</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/b/9/f645d973095522f611912d3109b.html" title="E0828">E0828</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/6/f63c884f56b58372d4c526ae663.html">Аратцева, Валентина Николаевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1906-03-30</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/e/d/f6483d70b61323ed3007855eade.html" title="E0832">E0832</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/7/f6449e3572d72ad23b6588b237b.html">Гордиенко, Алексей Яковлевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1907</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/b/f6447a847bf486b5793a9c4fabd.html" title="E0799">E0799</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/9/f644730fa6a5b3f307369101893.html">Шунько, Варвара Ефимовна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1908</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/3/9/f644b99a0fa4b3d9350b33f5193.html" title="E0815">E0815</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/2/0/f644b84d0c0c721252cd4ac002.html">Аратцева, Валентина Александровна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1909-11-07</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/6/f63c44c69242bee1b4ec1758466.html" title="E0000">E0000</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/9/f63c4454a047b9e996bbb84cd9b.html">Йошт, Ванда Яновна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1911</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/b/f6ea56004d210ed10707b5940b6.html" title="E0851">E0851</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/1/3/f6b6f539539569868d5f3518131.html">Лисивец, Галина Федосеевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1912</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/1/f64497d13e44ee4c695ffef0e1d.html" title="E0802">E0802</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/f/d/f63c8c9b11c3965d0563c61cadf.html">Аратцев, Алексей Ефимович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1913-09-27</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/5/f645bcbb0c56e34d813ec8965c.html" title="E0237">E0237</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/3/f63bc1562787376f99b2713853b.html">Орловская, Надежда Федосеевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1915</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/2/d/f6462c089465c29f33fbacc6bd2.html" title="E0830">E0830</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/e/f6462baea5a4960a7275a0b1ae3.html">Аратцев, Петр Александрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1915-03-05</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/8/5/f6447c99dfd7388d039dce87b58.html" title="E0800">E0800</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/8/f6447b9494b40ddf8df6ebdb186.html">Гордиенко, Мария Ефимовна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1917-03-18</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/1/9/f641f652cd34404a073ffe43091.html" title="E0484">E0484</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/e/e/f641f652cd33f56c0b6ac3394ee.html">Косарева, Раиса Кузминична</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1920-05-22</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/4/f/f6ea5eb1d64702747743daf72f4.html" title="E0861">E0861</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/e/8/f641f65243843fab1f267eb5d8e.html">Животок, Михаил Федосеевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1921-01-21</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/8/f64841097a779bf54b67cab2f8d.html" title="E0834">E0834</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/2/e/f648402efc5751d467ba401b3e2.html">Аратцева, Анастасия Иосифовна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1925</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/4/6/f641eec823d209386a5ea6e4b64.html" title="E0109">E0109</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/e/a/f641eec821f5aa8088c3e7be1ae.html">Аратцева, Зинаида Александровна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1928-06-17</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/2/9/f6f3df9278116c673958223ef92.html" title="E0866">E0866</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/4/b/f6b6fb42bb73f965e9aaaaf80b4.html">Зацаревная, Мария Федоровна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1929-07-26</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/e/3/f641eec856948c7d4393e79f83e.html" title="E0119">E0119</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/e/f641eec8555500e5449695fefe7.html">Куленок, Татьяна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1930</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/b/d/f6ea5b8b5992938d302154b0adb.html" title="E0853">E0853</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/6/f6ea58dd8d4eefc094d8938063.html">Лисивец, Надежда Степановна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1931-06-04</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/0/f641eec78b041eceabaefbf6f07.html" title="E0080">E0080</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/2/1/f641eec78925f556c411beaa12.html">Аратцев, Геннадий Александрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1933</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/7/f6ea5c71fd154c60ff607d2157c.html" title="E0855">E0855</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/3/f6ea594526482f0000826e6437.html">Лисивец, Нина Степановна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1934-11-07</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/4/7/f641eec744759c65c38559d1474.html" title="E0068">E0068</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/d/f641eec74296e652e5a9c6ac9d3.html">Аратцева, Вера Александровна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1935-08-24</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/f/a/f65f9da86ee4f15b3001fc15eaf.html" title="E0841">E0841</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/d/c/f63c4de358f2ad7d4b4474f88cd.html">Матвеев, Виктор Александрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1935-09-19</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/5/2/f65f9ebf8b339dc7c0ac1cb4425.html" title="E0843">E0843</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/c/a/f65f9e17cee605eea0f8d4c03ac.html">Матвеева, Тамара Михайловна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1935-10-18</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/8/f641f65204578e602fc52f34587.html" title="E0445">E0445</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/2/f641f6520272ba80523f99ba326.html">Орловский, Станислав Александрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1936</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/3/c/f644ba43bfb774709d01177efc3.html" title="E0816">E0816</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/5/f644b9c5d0f6e02a75361073c56.html">Аратцева, Эльвира Алексеевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1936</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/9/f6ea5d0e1a63643e89d7c919297.html" title="E0857">E0857</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/5/f6ea59f6b322549213ede64bd56.html">Лисивец, Валентина Степановна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1936-06-08</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/d/f644a67c422624d56c7db3f81d7.html" title="E0804">E0804</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/f/3/f644a60b8e452ffa748949c2c3f.html">Гордиенко, Яков Алексеевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1937-01-29</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/1/9/f63bd8b22782302d2508d2deb91.html" title="E0011">E0011</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/c/e/f63b7c7155a2bf56c44dc9f4aec.html">Аратцев, Евгений Александрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1937-05-16</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/2/e/f641eec7806de595fa5fc418e2.html" title="E0078">E0078</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/d/f641eec77de3f0ebee5f8d520d6.html">Хоров, Иван</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1937-07-01</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/2/f6484c23fc94d2b596bf8a54e2d.html" title="E0838">E0838</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/1/f6484b329695c39077ce9d64713.html">Гордиенко, Зоя Николаевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1937-09-01</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/e/d/f63bd97e4586934a463f0c6d4de.html" title="E0013">E0013</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/c/e/f63b7fc532247ec9c29b08034ec.html">Косарева, Ольга Александровна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1937-10-08</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/f/4/f63bd8fa201b69ff43fbc4d74f.html" title="E0012">E0012</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/9/a/f63b7daa1e44c6e600b8133ba9.html">Аратцева, Инна Александровна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1937-12-27</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/8/a/f6452937eb123f90f7324be5fa8.html" title="E0825">E0825</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/0/f/f63b9db276d53cbeef4a2aab7f0.html">Косарев, Артур Владимирович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1938-11-03</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/4/b/f641eec77981802cde4599bbfb4.html" title="E0075">E0075</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/9/f641eec772027693ee1b4036993.html">Хорова, Тамара Александровна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1939</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/b/0/f6ea5d8a8dc624c7708dc8be80b.html" title="E0859">E0859</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/c/7/f6ea5a3bbc86b710534b019d7c.html">Лисивец, Татьяна Степановна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1939-05-30</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/9/8/f6484e48a5c7aa61eda0fc89.html" title="E0840">E0840</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/0/9/f6484d3eb03792448918f2d0390.html">Гордиенко, Надежда Васильевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1940-05-07</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/9/1/f641eec6f402898d09e127af019.html" title="E0058">E0058</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/9/f641eec6f223c7a7e8d8ba1e097.html">Аратцев, Николай Александрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1941-03-18</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/0/f644a8201f3139efbf52476320c.html" title="E0807">E0807</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/1/9/f644a77759375f05d9d40a2a391.html">Гордиенко, Виктор Алексеевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1946-02-05</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/e/c/f641eec6d425fee574cc43e2ece.html" title="E0050">E0050</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/a/f641eec6cd42e2b9a13ab9aa7a7.html">Аратцев, Анатолий Александрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1947-07-18</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/b/1/f648487d0ae42c8d5e03701631b.html" title="E0837">E0837</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/4/6/f64847c9a8b476efe28ac885664.html">Сидоркин, Григорий Александрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1947-09</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/3/0/f6484713a447d8ede937bb72703.html" title="E0836">E0836</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/f/1/f64846903c09e3bd8df070141f.html">Захаров, Николай Иванович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1948-05-03</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/a/f65fa85dd636d8634cbe86b2fa6.html" title="E0845">E0845</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/5/f65fa7e60d37d71b5442dba1e57.html">Жаворонкова, Тамара Васильевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1950-05-03</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/5/4/f644a92b22259b657322424bd45.html" title="E0809">E0809</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/1/5/f644a888edc1b401fba010fe851.html">Сидоркина, Альбина Алексеевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1950-05-03</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/8/1/f644aa66eef659539457a969218.html" title="E0811">E0811</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/5/7/f644aa0784b4fdb0939e1d54f75.html">Захарова, Тамара Алексеевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1953-05-27</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/9/7/f6f3e536b626ae883dfe3748779.html" title="E0871">E0871</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/5/4/f6b6fbbaa53170a636b15523145.html">Зацаревная, Инна Михайловна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1954-03-13</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/4/c/f641eec850514a81b4169c974c4.html" title="E0117">E0117</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/9/1/f641eec84e713142e55cd1ab919.html">Аратцева, Людмила Генадьевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1955-02-13</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/9/0/f6f3e5bbdde3937e7ee20565409.html" title="E0872">E0872</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/6/f6b6fc239f0df31cb809dd0d67.html">Зацаревный, Владимир Михайлович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1958</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/3/3/f644c7e1c2d52a12d95247d5c33.html" title="E0819">E0819</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/e/f641eec71021b8c9d095930e3e6.html">Аратцева, Галина</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1959-05-13</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/e/2/f641eec7a7266a73c1c9b7d9b2e.html" title="E0085">E0085</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/c/0/f641eec7a5479474cf09f706a0c.html">Хорова, Татьяна Ивановна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1960-12-18</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/d/f63bd5bec6b590d17b37ff2dfd7.html" title="E0009">E0009</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/5/f63b799256b411e17bd74032c5b.html">Аратцева, Елена Артуровна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1961-07-01</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/4/9/f63bd56048b7d489573e93e3994.html" title="E0008">E0008</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/e/6/f63b792fe9e3186d99a15d58a6e.html">Аратцев, Александр Евгеньевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1967-07-19</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/c/f641eec6bf87dcaf75ae3aba2cc.html" title="E0048">E0048</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/9/f641eec6be4441ab586115109b.html">Аратцева, Ирина Евгеньевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1977</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/f/f/f644b25b15457fae617b06dacff.html" title="E0814">E0814</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/4/f641f65229446cc9b184f2f5a43.html">Орловский, Александр Станиславович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1978-06-04</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/e/9/f641eec879c394f488bf085969e.html" title="E0124">E0124</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/a/5/f641eec871c41a81d1dfd6c555a.html">Чумаченко, Павел</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1979</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/1/b/f644b1d7efd1154ca0fb11f35b1.html" title="E0813">E0813</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/9/a/f641f6523665ed926d704a1b8a9.html">Орловский, Алексей Станиславович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1985-08-01</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/f/c/f63bd9cee066e3c3e9f003475cf.html" title="E0014">E0014</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/9/f63b79cf8872e12939a3081609b.html">Аратцев, Максим Александрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1988</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/f/0/f641f64fea23fa95c483e38ac0f.html" title="E0346">E0346</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/5/2/f641f64fe271d8adeb87f95e525.html">Аратцева, Женя</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1988-04-19</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/2/2/f63bddf3fe16eb0826937a9a122.html" title="E0020">E0020</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/5/f63b7a0bc297303ce0087751f53.html">Аратцев, Евгений Александрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1988-07-08</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/a/b/f641eec7357e82fe8d097049ba.html" title="E0066">E0066</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/4/f641eec7339394810909e18e846.html">Литвинова, Влада</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1989-03-08</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/e/f63bde47229159469ed86a032e6.html" title="E0021">E0021</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/a/f63b7a9691e39e67bdc838ae4a6.html">Корнилова, Ольга</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1989-12-27</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/f/f63bdd6c6da8929991b485b0fc.html" title="E0019">E0019</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/a/f63b7a58b22155ec5f5acbf05a6.html">Аратцева, Елена Евгеньевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1990-08-25</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/1/8/f65fa8dcd0b5446a662d3556e81.html" title="E0846">E0846</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/2/f65fa87b4bf358dccb4fa92012b.html">Аратцев, Евгений Евгеньевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2004-07-30</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/2/5/f641eec71ac522cfb499eec8552.html" title="E0063">E0063</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/5/0/f641eec713e1c503c038cb8cd05.html">Литвинов, Матвей</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2009-02-23</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/2/f63bdb3e81c6906688683495a2d.html" title="E0015">E0015</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/9/f/f63bdadcaf41ecae11d30c1bef9.html">Аратцев, Александр Евгеньевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2010-02-10</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/0/f641eec98ff26298259df24bf0d.html" title="E0168">E0168</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/0/1/f641eec97fb303d696f268e9210.html">Половинко, Вениамин Эсквайр</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2016-02-09</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/7/f63bdbc72f116a819e81a88ec7c.html" title="E0016">E0016</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/2/a/f63bdb5b9967386d984c63f76a2.html">Аратцев, Илья Евгеньевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2016-03-25</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/b/c/f63bdc8894548945876256b6bcb.html" title="E0017">E0017</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/c/1/f63baa5ed434c3b101978a1a1c.html">Аратцев, Денис Максимович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2019-04-04</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/e/4/f63bdcd880118fc3ac293396e4e.html" title="E0018">E0018</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/2/4/f63baac611e79c43def382bd442.html">Аратцев, Павел Максимович</a></span>
+						</td>
+					</tr>
+					<tr class = "BeginLetter BeginType">
+						<td class="ColumnLetter"><a id="С" name="С" title="Типы событий на букву С">С</a></td>
+						<td class="ColumnType" title="Смерть">Смерть</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/8/f641eec7a2cd60f2d819b88d.html" title="E0083">E0083</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/5/3/f641eec79c869f5ea9704bf8e35.html">Гончарова, Вторая жена</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/2/8/f641eec82977afb759349fafd82.html" title="E0111">E0111</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/d/8/f641eec828377f3b6553df54b8d.html">Половинко, Иван</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/f/8/f641eec88d41fbd5d552e1a448f.html" title="E0129">E0129</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/b/f641eec88b6d3135f24f4f7cbb.html">Чумаченко, Николай</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/9/a/f641eec8baa2295ed309d3b12a9.html" title="E0140">E0140</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/d/1/f641eec8b6e59f17c4279f5931d.html">Иовлева, Александра</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/5/f641eec8c544a13a67bbac2145c.html" title="E0143">E0143</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/8/3/f641eec8bd211447bd16818fa38.html">Иовлева</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/1/4/f641eec8ca41f2c1890d789e341.html" title="E0145">E0145</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/c/8/f641eec8c8629597c259237d98c.html">Иовлев, Павел</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/3/8/f641eec91955971bbb419932e83.html" title="E0155">E0155</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/c/f641eec91273b299ddc046b4c6.html">Чумаченко, Дмитрий</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/b/9/f641eec91f93bedce3abf67de9b.html" title="E0157">E0157</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/d/5/f641eec91d11549d0b36809ec5d.html">Димитрюк, Александра</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/5/f/f641eeca8b938cde0a2a701eaf5.html" title="E0199">E0199</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/5/9/f641eeca89b24adf57021739b95.html">Орловский, Пётр</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/9/f641eecac601b41e6fac0b7b496.html" title="E0213">E0213</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/1/2/f641eecac386d8b76fe0ce10e21.html">Матвеева, Елена</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/5/b/f641eecad0a5a8846a3f1a782b5.html" title="E0215">E0215</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/2/b/f641eecac9c466be6f3aee575b2.html">Матвеев, Сергей</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/2/1/f641eecad8c30067d809ab3eb12.html" title="E0217">E0217</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/0/8/f641eecad467b069a6da251f780.html">Матвеева, Мария</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/3/9/f641eecade61660bfa3cdf4af93.html" title="E0219">E0219</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/d/f641eecadc81232a2aa8b2b42db.html">Матвеев, Анна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/7/f641eecaeb8676bbd3584b36d7d.html" title="E0221">E0221</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/1/d/f641eecae9025db5f57b41b53d1.html">Матвеева, Александра</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/4/f/f641eecaf3070b7a12ddfe861f4.html" title="E0223">E0223</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/2/6/f641eecaf12d88269aefd21862.html">Матвеев, Алексей</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/5/6/f641eecb0c022abe3307346b365.html" title="E0225">E0225</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/2/f641eecb09871279514f3b5d127.html">Матвеев, Елизавета</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/3/a/f641f65226c4da832a26df48a3.html" title="E0449">E0449</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/5/9/f641f65220235df126460625995.html">, Харитон</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/0/0/f641f6527935b631b431a20300.html" title="E0464">E0464</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/f/8/f641f65272f4de84e61ff93ac8f.html">Йошт, Галина</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/5/b/f641f6527e3f185d3eca7f2ab5.html" title="E0466">E0466</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/a/0/f641f6527cf2a84717bceb8d30a.html">Йошт, Виток</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate"></td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/b/e/f641f65289a2a9ca01417f237eb.html" title="E0468">E0468</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/1/8/f641f6528292ebee84e96cc9481.html">Йошт, Бронек</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1924</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/e/0/f64516caa76362426e49c97230e.html" title="E0821">E0821</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/4/3/f63c8a142bf1a3ff0228b233a34.html">Аратцев, Ефим</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1936</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/4/f6ea50b22b12eb7078169da9a46.html" title="E0848">E0848</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/b/f641f651f846c5b6bef89734eb6.html">Животок, Федосий Васильевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1937</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/9/2/f63bd46ffa021b54111cfa11c29.html" title="E0007">E0007</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/0/f63bc0e41cec4b4de45b52a207.html">Орловский, Александр Петрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1942</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/4/f/f6462c37a0b1e33070a2eee3ef4.html" title="E0831">E0831</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/e/f6462baea5a4960a7275a0b1ae3.html">Аратцев, Петр Александрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1943-05-05</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/3/f644984d8525c54e7d645208c3c.html" title="E0803">E0803</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/f/d/f63c8c9b11c3965d0563c61cadf.html">Аратцев, Алексей Ефимович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1952</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/0/3/f641eec7d1053630f387e99a430.html" title="E0092">E0092</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/e/f641eec7ca217c11a96fdb0f0e3.html">Иовлев, Николай</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1952</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/d/f64522e67e6203d94eb3cc50cd6.html" title="E0824">E0824</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/7/f63c8b06ef1709495aca7ddd773.html">Аратцева, Селектина</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1968</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/8/f6ea51d692522dffd3f59604786.html" title="E0850">E0850</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/1/f641f651f2a48be1de2f6e5b716.html">Охрименко, Устина Харитоновна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1968-10-30</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/a/7/f644bc740581425dda1818f527a.html" title="E0818">E0818</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/e/f6448619b384dd0eaa5ad5831eb.html">Аратцев, Семен Ефимович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1968-11-12</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/9/f6452968f566e9017fa9bccea96.html" title="E0826">E0826</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/0/f/f63b9db276d53cbeef4a2aab7f0.html">Косарев, Артур Владимирович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1972</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/9/f63c4895fd9abfc5613029d79d.html" title="E0024">E0024</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/d/f63c4802c35b23b2091a4a17d7.html">Матвеев, Александр</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1972-08-02</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/8/3/f641eec6de2242f8aa0e212b338.html" title="E0052">E0052</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/1/f641eec6dc45b0b294f9eb0f61b.html">Аратцев, Александр Ефимович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1977</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/2/0/f6ea5da691372b506fc800d402.html" title="E0860">E0860</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/c/7/f6ea5a3bbc86b710534b019d7c.html">Лисивец, Татьяна Степановна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1977-01-02</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/4/5/f6447d88bc53ae29f220c334154.html" title="E0801">E0801</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/8/f6447b9494b40ddf8df6ebdb186.html">Гордиенко, Мария Ефимовна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1978</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/2/f63c4535e9d6ac573afdf269026.html" title="E0022">E0022</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/9/f63c4454a047b9e996bbb84cd9b.html">Йошт, Ванда Яновна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1978-06-18</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/4/0/f645d9a85ff6e5c3ae9ebc0f204.html" title="E0829">E0829</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/6/f63c884f56b58372d4c526ae663.html">Аратцева, Валентина Николаевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1985-09</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/6/7/f648419756055c5ea24c12b4b76.html" title="E0835">E0835</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/2/e/f648402efc5751d467ba401b3e2.html">Аратцева, Анастасия Иосифовна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1986-11-24</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/2/5/f6483eb62d82e7187b05f128b52.html" title="E0833">E0833</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/7/f6449e3572d72ad23b6588b237b.html">Гордиенко, Алексей Яковлевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">1997</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/e/c/f641f652cf12b5b0b11e82819ce.html" title="E0485">E0485</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/e/e/f641f652cd33f56c0b6ac3394ee.html">Косарева, Раиса Кузминична</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2000-03-05</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/6/f645bd05894678e80fab519776c.html" title="E0827">E0827</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/3/f63bc1562787376f99b2713853b.html">Орловская, Надежда Федосеевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2002</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/7/5/f6ea561d07f6012ea805a36bd57.html" title="E0852">E0852</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/1/3/f6b6f539539569868d5f3518131.html">Лисивец, Галина Федосеевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2006-06-18</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/c/f641eec77f22a5f960f86632fcd.html" title="E0077">E0077</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/d/f641eec77de3f0ebee5f8d520d6.html">Хоров, Иван</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2008-08-16</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/3/a/f6f3e00e02a670b4b3dfdefa3.html" title="E0867">E0867</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/4/b/f6b6fb42bb73f965e9aaaaf80b4.html">Зацаревная, Мария Федоровна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2009-05-12</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/3/c/f641eec78ce28ce2e520a5e64c3.html" title="E0081">E0081</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/2/1/f641eec78925f556c411beaa12.html">Аратцев, Геннадий Александрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2010-05-22</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/f/f6ea5ec8476654dd7e14a9da5fc.html" title="E0862">E0862</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/e/8/f641f65243843fab1f267eb5d8e.html">Животок, Михаил Федосеевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2011-02-03</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/f/8/f641eec85fe24e1cc191336ea8f.html" title="E0120">E0120</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/e/f641eec8555500e5449695fefe7.html">Куленок, Татьяна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2013</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/f/f/f65f9edeefe4eccac63252352ff.html" title="E0844">E0844</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/c/a/f65f9e17cee605eea0f8d4c03ac.html">Матвеева, Тамара Михайловна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2014-07-18</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/f/d/f6484c76eef33122652984b12df.html" title="E0839">E0839</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/1/f6484b329695c39077ce9d64713.html">Гордиенко, Зоя Николаевна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2015</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/f/2/f6ea5ba41a81c5437d1f3eefa2f.html" title="E0854">E0854</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/6/f6ea58dd8d4eefc094d8938063.html">Лисивец, Надежда Степановна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2017</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/4/f65f9dde5895762870ec4e2cb4d.html" title="E0842">E0842</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/d/c/f63c4de358f2ad7d4b4474f88cd.html">Матвеев, Виктор Александрович</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2019</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/9/2/f6ea5c88c2d2d1d5baf50363d29.html" title="E0856">E0856</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/7/3/f6ea594526482f0000826e6437.html">Лисивец, Нина Степановна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2021</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/c/4/f6ea5d20578f92926a230fc54c.html" title="E0858">E0858</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/6/5/f6ea59f6b322549213ede64bd56.html">Лисивец, Валентина Степановна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2022-05-25</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/2/3/f644a6d3f9a27cc7b4321402532.html" title="E0805">E0805</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/f/3/f644a60b8e452ffa748949c2c3f.html">Гордиенко, Яков Алексеевич</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2022-06-29</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/4/2/f63bd5f657846bd135f0b13b524.html" title="E0010">E0010</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/b/5/f63b799256b411e17bd74032c5b.html">Аратцева, Елена Артуровна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2022-10</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/d/c/f641eec745b6d96d8c019da1cd.html" title="E0069">E0069</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/3/d/f641eec74296e652e5a9c6ac9d3.html">Аратцева, Вера Александровна</a></span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnLetter"></td>
+						<td class="ColumnType" title="&nbsp;">&nbsp;</td>
+						<td class="ColumnDate">2024-05-31</td>
+						<td class="ColumnGRAMPSID">
+							<a href="./evt/f/5/fa11e460cbb55250608b6b7375f.html" title="E0100">E0100</a>
+						</td>
+						<td class="ColumnPerson">
+							<span class="person"><a href="ppl/9/a/f63b7daa1e44c6e600b8133ba9.html">Аратцева, Инна Александровна</a></span>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
+		<div class="fullclear"></div>
+		<div id="footer">
+			<p id="createdate">
+			Создано с помощью <a href="http://gramps-project.org/">Gramps</a> AIO64-5.2.2-r1-f905d14<br />Последнее изменение было сделано 2024-06-15 19:00:05<br />Создано для Вся база данных
+			</p>
+			<p id="copyright">
+			
+			</p>
+		</div>
+	</div>
+</body>
+</html>

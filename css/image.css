@@ -1,0 +1,67 @@
+.box {
+  width: 875px;
+  height: 250px;
+  background: red;
+  border: 5px solid #dc143c;
+  padding: 1em;
+  margin-left: 3px;
+}
+
+img {
+  border: 0px solid #0000bf;
+  board-radius: 76px;
+  width: auto;
+  height: 75%;
+}
+
+.cover {
+  object-fit: cover;
+}
+
+.contain {
+  object-fit: contain;
+}
+
+.zoom-wrapper {
+      height: 400px;
+      overflow: hidden;
+      board-radius: 16px;
+}
+
+.zoom-wrapper img {
+      object-fit: cover;
+      transition: transform 0.8s;
+      height: 90%;
+}
+
+.zoom-wrapper:hover img {
+      transform: scale(1.5);
+}  
+
+.lena4-image {
+   width: 320px;
+   max-width: 50%;
+   background: #ff8c00;
+   align-item: center;
+}
+
+.lena4-image img {
+    width: 90%;
+    height: auto;
+    margin: 5px 11px 10px 11px;
+}
+
+.lena4-image.pull-left {
+  float: left;
+  margin: 0 8px 2px 0px;
+}
+
+.lena4-image.pull-right {
+  float: right;
+  margin: 0px 100px 50px 20px;
+} 
+
+.lena4-image.pull-none {
+  float: none;  
+  margin: 0 auto 2p;
+} 

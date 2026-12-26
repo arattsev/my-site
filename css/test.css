@@ -1,0 +1,210 @@
+.header {
+  grid-area: hd;
+  background-color: rgba(82, 29, 179, 0.5); /* Фон красим фиолетовым */
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+.footer {
+  grid-area: ft;
+  background-color: rgba(0, 29, 179, 0.5); /* Фон красим фиолетовым */
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+  border: 5px double;
+}
+.content {
+  grid-area: main;
+  background-color: rgba(0, 29, 0, 0.5); /* Фон красим фиолетовым */
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+  order: 1px dashed;
+}
+
+.square1 {
+  grid-area: sq1;
+  background-color: rgba(0, 29, 45, 0.5); /* Фон красим фиолетовым */
+  border: 8px double;
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+
+.square2 {
+  grid-area: sq2;
+  background-color: rgba(128, 29, 0, 0.5); /* Фон красим фиолетовым */
+  border: 1px dashed;
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+
+.square3 {
+  grid-area: sq3;
+  background-color: rgba(128, 129, 0, 0.5); /* Фон красим фиолетовым */
+  border: 1px dashed;
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+
+.square4 {
+  grid-area: sq4;
+  background-color: rgba(128, 129, 64, 0.5); /* Фон красим фиолетовым */
+  border: 1px dashed;
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+
+.square5 {
+  grid-area: sq5;
+  background-color: rgba(128, 0, 123, 0.5); /* Фон красим фиолетовым */
+  border: 1px dashed;
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+
+.square6 {
+  grid-area: sq6;
+  background-color: rgba(32, 129, 0, 0.5); /* Фон красим фиолетовым */
+  border: 1px dashed;
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+
+.square7 {
+  grid-area: sq7;
+  background-color: rgba(32, 29, 0, 0.5); /* Фон красим фиолетовым */
+  border: 1px dashed;
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+
+.square8 {
+  grid-area: sq8;
+  background-color: rgba(32, 19, 10, 0.5); /* Фон красим фиолетовым */
+  border: 1px dashed;
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+
+.A1 {
+  grid-area: A1;
+  background-color: rgba(32, 32, 32, 0.5); /* Фон красим фиолетовым */
+  border: 1px dashed;
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+
+.A2 {
+  grid-area: A2;
+  background-color: rgba(32, 32, 0, 0.5); /* Фон красим фиолетовым */
+  border: 1px dashed;
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+
+.A3 {
+  grid-area: A3;
+  background-color: rgba(32, 0, 0, 0.5); /* Фон красим фиолетовым */
+  border: 1px dashed;
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+
+.A4 {
+  grid-area: A4;
+  background-color: rgba(32, 32, 64, 0.5); /* Фон красим фиолетовым */
+  border: 1px dashed;
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+
+.A5 {
+  grid-area: A5;
+  background-color: rgba(32, 0, 64, 0.5); /* Фон красим фиолетовым */
+  border: 1px dashed;
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+
+.A6 {
+  grid-area: A6;
+  background-color: rgba(0, 0, 64, 0.5); /* Фон красим фиолетовым */
+  border: 1px dashed;
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+
+.A7 {
+  grid-area: A7;
+  background-color: rgba(64, 64, 64, 0.5); /* Фон красим фиолетовым */
+  border: 1px dashed;
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+
+.A8 {
+  grid-area: A8;
+  background-color: rgba(32, 64, 64, 0.5); /* Фон красим фиолетовым */
+  border: 1px dashed;
+  border-radius: 16px; /* Скругляем углы на 16 пикселей */
+}
+
+.sidebar {
+  grid-area: sd;
+  background-color: rgba(82, 29, 0, 0.5); /* Фон красим фиолетовым */
+  border: 1px dashed;
+  border-radius: 10px; /* Скругляем углы на 10 пикселей */
+}
+
+.wrapper {
+  display: grid;
+  top: 0px;
+  position: relative;
+  border: 2px solid rgb(80, 145, 27); /* Обводим зелёной линией */
+  border-radius: 16px; /* Скругляем углы на 5 пикселей */
+  grid-template-columns: repeat(8, 150px);
+  grid-auto-rows: minmax(150px, 200px);
+  grid-template-areas:
+    "hd hd hd  hd  hd hd . ."
+    "sd sq8 sq5  sq2  . sq7 . sq1"
+    "sd sq6 main  main main main . ."
+    "sd  sq4  . .  sq3 . . ."
+    "ft ft ft ft  ft ft ft ft";
+}
+
+.container1 {
+  display: grid;
+  top: 20px;
+  gap: 5px;
+  position: relative; 
+  border: 2px solid rgb(80, 145, 27); /* Обводим зелёной линией */
+  border-radius: 16px; /* Скругляем углы на 5 пикселей */
+/*  grid-template-columns: repeat(16, 1fr);*/
+  grid-template-columns: repeat(16, 100px);
+  grid-auto-rows: minmax(100px, 150px);
+  grid-template-areas:
+    "hd hd hd  hd hd hd . . . . . . . . . ."
+    "sd sq8 sq5  sq2  . sq7 . sq1 . . . . . . . ."
+    "sd  sq6 sq6 main main main . . . . . . . . . ."
+    "sd  sq4  . .  sq3 . . . . . . . . . . ."
+    "A1  A1  A2 A2  A3 A3 A4 A4 . . . . . . . ."
+    "A5  .  A6 .  A7 . A8 . . . . . . . . ."
+    "ft ft ft ft  ft ft ft ft . . . . . . . .";
+}
+
+.red-text-shadow {
+  text-shadow: yellow 0 -2px;
+  text-align: center;
+  padding: 20px;
+}
+/* неоновый текст*/
+.sign-wrap-2 {
+    /*background: #337AB7;*/
+    background: blue;
+    border-radius: 16px; /* Скругляем углы на 16 пикселей */
+    text-align: center;
+    padding: 24px;
+}
+.sign-wrap-2 .sign_word {
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 50px;
+    color: #FFF;
+    font-family: 'Roboto', sans-serif;
+    text-transform: uppercase;
+    animation: 2s neon-2 alternate-reverse infinite;
+}
+@keyframes neon-2 {
+    from {
+        text-shadow: 0 0 5px #FFF,
+        0 0 10px #FFF,
+        0 0 15px #FFF,
+        0 0 20px #BFE2FF;
+    }
+    to {
+        text-shadow: 0 0 20px #BFE2FF,
+        0 0 35px #BFE2FF,
+        0 0 40px #BFE2FF,
+        0 0 50px #BFE2FF,
+        0 0 800px #BFE2FF;
+    }
+}    

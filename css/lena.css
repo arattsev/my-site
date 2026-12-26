@@ -1,0 +1,62 @@
+  body {
+  color: #fff;
+  font: 600 14px/24px "Open Sans", "HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", Sans-Serif;
+}
+.box-set,
+.box {
+  border-radius: 16px;
+}
+.box-set {
+  top: 10px;
+  background: #eaeaed;
+  height: 760px;
+  position: relative;
+}
+
+.box-set1,
+.box {
+  border-radius: 16px;
+}
+.box-set1 {
+  background: #1aeaed;
+  height: 500px;
+  position: relative;
+  top: 30px;
+}
+
+.box {
+  background: #2db34a;
+  height: 300px;
+  line-height: 100px;
+  position: absolute; 
+  text-align: center;
+  width: 300px;
+}
+.box-1 {
+  top: 6%;
+  left:12%;
+  background: red;
+}
+.box-2 {
+  top: 150px;
+  right: 325px;
+  background: blue;
+}
+.box-3 {
+  bottom: -2px;
+  right: 1px;
+}
+.box-4 {
+  bottom: 0;
+  background: #ffb34a;
+}
+
+img {
+  border: 2px solid #0000bf;
+  border-radius: 128px;
+  position: relative; 
+  width: auto;
+  height: 85%;
+  top: 15px;
+
+}
