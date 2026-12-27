@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Семейное дерево — интерактивная схема</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #f4f5f7;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    #toolbar {
+      position: fixed;
+      top: 15px;
+      left: 15px;
+      z-index: 100;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      background: rgba(255, 255, 255, 0.95);
+      padding: 10px 14px;
+      border-radius: 10px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+    }
+    #toolbar button, #toolbar a {
+      border: 1px solid #d0d7de;
+      background: #fff;
+      color: #222;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+    }
+    #toolbar button:hover, #toolbar a:hover {
+      background: #f0f2f5;
+    }
+    #viewport {
+      width: 100%;
+      height: 100%;
+      cursor: grab;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #viewport:active {
+      cursor: grabbing;
+    }
+    #tree-img {
+      transform-origin: 0 0;
+      user-select: none;
+      -webkit-user-drag: none;
+      max-width: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="toolbar">
+    <a href="index.html">← Назад</a>
+    <button type="button" id="zoom-in">＋ Приблизить</button>
+    <button type="button" id="zoom-out">－ Отдалить</button>
+    <button type="button" id="zoom-reset">Сбросить</button>
+  </div>
+
+  <div id="viewport">
+    <img id="tree-img" src="tree.svg" alt="Семейное дерево">
+  </div>
+
+  <script>
+    const viewport = document.getElementById('viewport');
+    const img = document.getElementById('tree-img');
+
+    let scale = 1;
+    let panX = 0;
+    let panY = 0;
+    let isDragging = false;
+    let startX = 0;
+    let startY = 0;
+
+    function updateTransform() {
+      img.style.transform = `translate(${panX}px, ${panY}px) scale(${scale})`;
+    }
+
+    function fitToScreen() {
+      const vw = viewport.clientWidth;
+      const vh = viewport.clientHeight;
+      const iw = img.naturalWidth || img.width || 1000;
+      const ih = img.naturalHeight || img.height || 800;
+      scale = Math.min(vw / iw, vh / ih) * 0.92;
+      if (!isFinite(scale) || scale <= 0) scale = 1;
+      panX = (vw - iw * scale) / 2;
+      panY = (vh - ih * scale) / 2;
+      updateTransform();
+    }
+
+    img.addEventListener('load', fitToScreen);
+    if (img.complete) fitToScreen();
+
+    viewport.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      const rect = viewport.getBoundingClientRect();
+      const mouseX = e.clientX - rect.left;
+      const mouseY = e.clientY - rect.top;
+
+      const factor = e.deltaY < 0 ? 1.15 : 0.87;
+      const newScale = Math.min(Math.max(scale * factor, 0.05), 20);
+
+      panX = mouseX - (mouseX - panX) * (newScale / scale);
+      panY = mouseY - (mouseY - panY) * (newScale / scale);
+      scale = newScale;
+      updateTransform();
+    }, { passive: false });
+
+    viewport.addEventListener('mousedown', (e) => {
+      isDragging = true;
+      startX = e.clientX - panX;
+      startY = e.clientY - panY;
+    });
+
+    window.addEventListener('mousemove', (e) => {
+      if (!isDragging) return;
+      panX = e.clientX - startX;
+      panY = e.clientY - startY;
+      updateTransform();
+    });
+
+    window.addEventListener('mouseup', () => {
+      isDragging = false;
+    });
+
+    document.getElementById('zoom-in').addEventListener('click', () => {
+      scale = Math.min(scale * 1.25, 20);
+      updateTransform();
+    });
+
+    document.getElementById('zoom-out').addEventListener('click', () => {
+      scale = Math.max(scale * 0.8, 0.05);
+      updateTransform();
+    });
+
+    document.getElementById('zoom-reset').addEventListener('click', fitToScreen);
+  </script>
+
+</body>
+</html>
