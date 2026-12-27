@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Семейное дерево — интерактивная схема</title>
   <style>
     * { box-sizing: border-box; }
@@ -14,25 +14,28 @@
       overflow: hidden;
       background: #f4f5f7;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      touch-action: none;
     }
     #toolbar {
       position: fixed;
       top: 15px;
       left: 15px;
-      z-index: 100;
+      z-index: 9999;
       display: flex;
       gap: 8px;
       flex-wrap: wrap;
-      background: rgba(255, 255, 255, 0.95);
+      background: rgba(255, 255, 255, 0.96);
       padding: 10px 14px;
       border-radius: 10px;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
     }
     #toolbar button, #toolbar a {
+      -webkit-appearance: none;
+      appearance: none;
       border: 1px solid #d0d7de;
-      background: #fff;
-      color: #222;
-      padding: 6px 12px;
+      background: #ffffff;
+      color: #222222;
+      padding: 7px 12px;
       border-radius: 6px;
       font-size: 14px;
       font-weight: 600;
@@ -45,22 +48,25 @@
       background: #f0f2f5;
     }
     #viewport {
+      position: relative;
       width: 100%;
       height: 100%;
       cursor: grab;
       overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
     }
     #viewport:active {
       cursor: grabbing;
     }
     #tree-img {
+      position: absolute;
+      top: 0;
+      left: 0;
       transform-origin: 0 0;
       user-select: none;
+      -webkit-user-select: none;
       -webkit-user-drag: none;
       max-width: none;
+      display: block;
     }
   </style>
 </head>
@@ -87,16 +93,17 @@
     let isDragging = false;
     let startX = 0;
     let startY = 0;
+    let baseGestureScale = 1;
 
     function updateTransform() {
-      img.style.transform = `translate(${panX}px, ${panY}px) scale(${scale})`;
+      img.style.transform = `translate3d(${panX}px, ${panY}px, 0) scale(${scale})`;
     }
 
     function fitToScreen() {
       const vw = viewport.clientWidth;
       const vh = viewport.clientHeight;
-      const iw = img.naturalWidth || img.width || 1000;
-      const ih = img.naturalHeight || img.height || 800;
+      const iw = img.naturalWidth || img.getBoundingClientRect().width || 1200;
+      const ih = img.naturalHeight || img.getBoundingClientRect().height || 800;
       scale = Math.min(vw / iw, vh / ih) * 0.92;
       if (!isFinite(scale) || scale <= 0) scale = 1;
       panX = (vw - iw * scale) / 2;
@@ -105,7 +112,7 @@
     }
 
     img.addEventListener('load', fitToScreen);
-    if (img.complete) fitToScreen();
+    if (img.complete) setTimeout(fitToScreen, 50);
 
     viewport.addEventListener('wheel', (e) => {
       e.preventDefault();
@@ -113,14 +120,26 @@
       const mouseX = e.clientX - rect.left;
       const mouseY = e.clientY - rect.top;
 
-      const factor = e.deltaY < 0 ? 1.15 : 0.87;
-      const newScale = Math.min(Math.max(scale * factor, 0.05), 20);
+      const factor = e.deltaY < 0 ? 1.12 : 0.89;
+      const newScale = Math.min(Math.max(scale * factor, 0.05), 25);
 
       panX = mouseX - (mouseX - panX) * (newScale / scale);
       panY = mouseY - (mouseY - panY) * (newScale / scale);
       scale = newScale;
       updateTransform();
     }, { passive: false });
+
+    viewport.addEventListener('gesturestart', (e) => {
+      e.preventDefault();
+      baseGestureScale = scale;
+    });
+
+    viewport.addEventListener('gesturechange', (e) => {
+      e.preventDefault();
+      const newScale = Math.min(Math.max(baseGestureScale * e.scale, 0.05), 25);
+      scale = newScale;
+      updateTransform();
+    });
 
     viewport.addEventListener('mousedown', (e) => {
       isDragging = true;
@@ -139,8 +158,29 @@
       isDragging = false;
     });
 
+    viewport.addEventListener('touchstart', (e) => {
+      if (e.touches.length === 1) {
+        isDragging = true;
+        startX = e.touches[0].clientX - panX;
+        startY = e.touches[0].clientY - panY;
+      }
+    }, { passive: false });
+
+    viewport.addEventListener('touchmove', (e) => {
+      if (isDragging && e.touches.length === 1) {
+        e.preventDefault();
+        panX = e.touches[0].clientX - startX;
+        panY = e.touches[0].clientY - startY;
+        updateTransform();
+      }
+    }, { passive: false });
+
+    viewport.addEventListener('touchend', () => {
+      isDragging = false;
+    });
+
     document.getElementById('zoom-in').addEventListener('click', () => {
-      scale = Math.min(scale * 1.25, 20);
+      scale = Math.min(scale * 1.25, 25);
       updateTransform();
     });
 
