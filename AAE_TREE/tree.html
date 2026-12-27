@@ -57,16 +57,19 @@
     #viewport:active {
       cursor: grabbing;
     }
-    #tree-img {
+    #svg-stage {
       position: absolute;
       top: 0;
       left: 0;
       transform-origin: 0 0;
       user-select: none;
       -webkit-user-select: none;
-      -webkit-user-drag: none;
-      max-width: none;
+      will-change: transform;
+    }
+    #svg-stage svg {
       display: block;
+      shape-rendering: geometricPrecision;
+      text-rendering: geometricPrecision;
     }
   </style>
 </head>
@@ -80,12 +83,12 @@
   </div>
 
   <div id="viewport">
-    <img id="tree-img" src="tree.svg" alt="Семейное дерево">
+    <div id="svg-stage"></div>
   </div>
 
   <script>
     const viewport = document.getElementById('viewport');
-    const img = document.getElementById('tree-img');
+    const stage = document.getElementById('svg-stage');
 
     let scale = 1;
     let panX = 0;
@@ -94,25 +97,55 @@
     let startX = 0;
     let startY = 0;
     let baseGestureScale = 1;
+    let svgEl = null;
+    let baseW = 1200;
+    let baseH = 800;
 
     function updateTransform() {
-      img.style.transform = `translate3d(${panX}px, ${panY}px, 0) scale(${scale})`;
+      if (!svgEl) return;
+      svgEl.setAttribute('width', baseW * scale);
+      svgEl.setAttribute('height', baseH * scale);
+      stage.style.transform = `translate3d(${panX}px, ${panY}px, 0)`;
     }
 
     function fitToScreen() {
+      if (!svgEl) return;
       const vw = viewport.clientWidth;
       const vh = viewport.clientHeight;
-      const iw = img.naturalWidth || img.getBoundingClientRect().width || 1200;
-      const ih = img.naturalHeight || img.getBoundingClientRect().height || 800;
-      scale = Math.min(vw / iw, vh / ih) * 0.92;
+      scale = Math.min(vw / baseW, vh / baseH) * 0.92;
       if (!isFinite(scale) || scale <= 0) scale = 1;
-      panX = (vw - iw * scale) / 2;
-      panY = (vh - ih * scale) / 2;
+      panX = (vw - baseW * scale) / 2;
+      panY = (vh - baseH * scale) / 2;
       updateTransform();
     }
 
-    img.addEventListener('load', fitToScreen);
-    if (img.complete) setTimeout(fitToScreen, 50);
+    fetch('tree.svg')
+      .then(res => res.text())
+      .then(svgText => {
+        stage.innerHTML = svgText;
+        svgEl = stage.querySelector('svg');
+        if (!svgEl) return;
+
+        const vb = svgEl.viewBox && svgEl.viewBox.baseVal;
+        if (vb && vb.width > 0 && vb.height > 0) {
+          baseW = vb.width;
+          baseH = vb.height;
+        } else {
+          const wAttr = parseFloat(svgEl.getAttribute('width'));
+          const hAttr = parseFloat(svgEl.getAttribute('height'));
+          if (wAttr > 0 && hAttr > 0) {
+            baseW = wAttr;
+            baseH = hAttr;
+            svgEl.setAttribute('viewBox', `0 0 ${baseW} ${baseH}`);
+          } else {
+            const box = svgEl.getBBox();
+            baseW = box.width || 1200;
+            baseH = box.height || 800;
+            svgEl.setAttribute('viewBox', `${box.x} ${box.y} ${baseW} ${baseH}`);
+          }
+        }
+        fitToScreen();
+      });
 
     viewport.addEventListener('wheel', (e) => {
       e.preventDefault();
@@ -120,8 +153,8 @@
       const mouseX = e.clientX - rect.left;
       const mouseY = e.clientY - rect.top;
 
-      const factor = e.deltaY < 0 ? 1.12 : 0.89;
-      const newScale = Math.min(Math.max(scale * factor, 0.05), 25);
+      const factor = e.deltaY < 0 ? 1.15 : 0.87;
+      const newScale = Math.min(Math.max(scale * factor, 0.05), 30);
 
       panX = mouseX - (mouseX - panX) * (newScale / scale);
       panY = mouseY - (mouseY - panY) * (newScale / scale);
@@ -136,8 +169,7 @@
 
     viewport.addEventListener('gesturechange', (e) => {
       e.preventDefault();
-      const newScale = Math.min(Math.max(baseGestureScale * e.scale, 0.05), 25);
-      scale = newScale;
+      scale = Math.min(Math.max(baseGestureScale * e.scale, 0.05), 30);
       updateTransform();
     });
 
@@ -180,7 +212,7 @@
     });
 
     document.getElementById('zoom-in').addEventListener('click', () => {
-      scale = Math.min(scale * 1.25, 25);
+      scale = Math.min(scale * 1.25, 30);
       updateTransform();
     });
 
